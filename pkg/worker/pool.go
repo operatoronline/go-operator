@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/session"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/session"
 )
 
 // Pool manages a group of workers for horizontal scaling.

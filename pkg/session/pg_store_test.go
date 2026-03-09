@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 // testPGDB returns a *sql.DB connected to a test PostgreSQL instance,

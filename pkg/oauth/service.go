@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/auth"
+	"github.com/operatoronline/go-operator/pkg/auth"
 )
 
 // Service manages OAuth 2.0 authorization flows with PKCE support.

@@ -9,7 +9,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/operatoronline/Operator-OS/pkg/services"
+	"github.com/operatoronline/go-operator/pkg/services"
 )
 
 // NewServicesCommand returns the `operator services` command.

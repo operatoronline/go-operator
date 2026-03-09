@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	operatorconfig "github.com/operatoronline/Operator-OS/pkg/config"
+	operatorconfig "github.com/operatoronline/go-operator/pkg/config"
 )
 
 const (

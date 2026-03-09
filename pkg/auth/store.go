@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/fileutil"
+	"github.com/operatoronline/go-operator/pkg/fileutil"
 )
 
 // globalStore is the optional CredentialStore backend. When set, the

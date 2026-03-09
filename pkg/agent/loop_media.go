@@ -1,5 +1,5 @@
 // Operator - Ultra-lightweight personal AI agent
-// Operator OS — github.com/operatoronline/Operator-OS
+// Operator OS — github.com/operatoronline/go-operator
 // License: MIT
 //
 // Copyright (c) 2026 Operator contributors
@@ -15,9 +15,9 @@ import (
 
 	"github.com/h2non/filetype"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/media"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/media"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 // resolveMediaRefs replaces media:// refs in message Media fields with base64 data URLs.

@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/operatoronline/Operator-OS/pkg/cron"
+	"github.com/operatoronline/go-operator/pkg/cron"
 )
 
 func newAddCommand(storePath func() string) *cobra.Command {

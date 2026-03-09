@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/users"
+	"github.com/operatoronline/go-operator/pkg/users"
 )
 
 // API provides HTTP handlers for OAuth 2.0 flows.

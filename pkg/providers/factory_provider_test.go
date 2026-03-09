@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 func TestExtractProtocol(t *testing.T) {

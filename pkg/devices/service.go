@@ -6,12 +6,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/constants"
-	"github.com/operatoronline/Operator-OS/pkg/devices/events"
-	"github.com/operatoronline/Operator-OS/pkg/devices/sources"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/state"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/constants"
+	"github.com/operatoronline/go-operator/pkg/devices/events"
+	"github.com/operatoronline/go-operator/pkg/devices/sources"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/state"
 )
 
 type Service struct {

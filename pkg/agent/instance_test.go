@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 func TestNewAgentInstance_UsesDefaultsTemperatureAndMaxTokens(t *testing.T) {

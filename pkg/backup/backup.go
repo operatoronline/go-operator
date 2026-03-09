@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 // Config holds backup configuration.

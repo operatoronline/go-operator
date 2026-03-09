@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/audit"
-	"github.com/operatoronline/Operator-OS/pkg/users"
+	"github.com/operatoronline/go-operator/pkg/audit"
+	"github.com/operatoronline/go-operator/pkg/users"
 )
 
 // API provides HTTP handlers for admin management endpoints.

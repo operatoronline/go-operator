@@ -1,6 +1,6 @@
 package shopify
 
-import "github.com/operatoronline/Operator-OS/pkg/integrations"
+import "github.com/operatoronline/go-operator/pkg/integrations"
 
 // Customer tool names.
 const (

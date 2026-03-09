@@ -9,8 +9,8 @@ import (
 	"github.com/gdamore/tcell/v2"
 	"github.com/rivo/tview"
 
-	configstore "github.com/operatoronline/Operator-OS/cmd/operator-launcher-tui/internal/config"
-	operatorconfig "github.com/operatoronline/Operator-OS/pkg/config"
+	configstore "github.com/operatoronline/go-operator/cmd/operator-launcher-tui/internal/config"
+	operatorconfig "github.com/operatoronline/go-operator/pkg/config"
 )
 
 type appState struct {

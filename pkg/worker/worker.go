@@ -18,10 +18,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/metrics"
-	"github.com/operatoronline/Operator-OS/pkg/session"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/metrics"
+	"github.com/operatoronline/go-operator/pkg/session"
 )
 
 // ErrWorkerStopped is returned when operations are attempted on a stopped worker.

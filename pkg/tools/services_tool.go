@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/services"
+	"github.com/operatoronline/go-operator/pkg/services"
 )
 
 // ServicesTool lets agents inspect and manage the managed services infrastructure.

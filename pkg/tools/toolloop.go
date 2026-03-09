@@ -1,5 +1,5 @@
 // Operator - Ultra-lightweight personal AI agent
-// Operator OS — github.com/operatoronline/Operator-OS
+// Operator OS — github.com/operatoronline/go-operator
 // License: MIT
 //
 // Copyright (c) 2026 Operator contributors
@@ -11,9 +11,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
-	"github.com/operatoronline/Operator-OS/pkg/utils"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/utils"
 )
 
 // ToolLoopConfig configures the tool execution loop.

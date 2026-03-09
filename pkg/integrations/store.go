@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 // UserIntegration tracks the status of an integration for a specific user.

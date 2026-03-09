@@ -3,8 +3,8 @@
 package shopify
 
 import (
-	"github.com/operatoronline/Operator-OS/pkg/integrations"
-	"github.com/operatoronline/Operator-OS/pkg/oauth"
+	"github.com/operatoronline/go-operator/pkg/integrations"
+	"github.com/operatoronline/go-operator/pkg/oauth"
 )
 
 // Provider IDs.

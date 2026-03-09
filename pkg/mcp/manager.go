@@ -15,8 +15,8 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 // headerTransport is an http.RoundTripper that adds custom headers to requests

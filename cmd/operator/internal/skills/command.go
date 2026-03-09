@@ -6,8 +6,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
-	"github.com/operatoronline/Operator-OS/pkg/skills"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/pkg/skills"
 )
 
 type deps struct {

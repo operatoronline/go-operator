@@ -5,7 +5,7 @@ package sources
 import (
 	"context"
 
-	"github.com/operatoronline/Operator-OS/pkg/devices/events"
+	"github.com/operatoronline/go-operator/pkg/devices/events"
 )
 
 type USBMonitor struct{}

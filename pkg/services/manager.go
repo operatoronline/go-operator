@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 // ServiceState represents the current state of a managed service.

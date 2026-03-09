@@ -18,8 +18,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 // generateTestAESKeyApp generates a valid test AES key for WeCom App

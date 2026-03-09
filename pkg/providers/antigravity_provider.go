@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/auth"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/auth"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 const (

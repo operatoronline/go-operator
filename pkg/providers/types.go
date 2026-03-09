@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers/protocoltypes"
+	"github.com/operatoronline/go-operator/pkg/providers/protocoltypes"
 )
 
 type (

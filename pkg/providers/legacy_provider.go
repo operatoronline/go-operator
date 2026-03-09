@@ -8,7 +8,7 @@ package providers
 import (
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 // CreateProvider creates a provider based on the configuration.

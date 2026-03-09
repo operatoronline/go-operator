@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/audit"
-	"github.com/operatoronline/Operator-OS/pkg/users"
+	"github.com/operatoronline/go-operator/pkg/audit"
+	"github.com/operatoronline/go-operator/pkg/users"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

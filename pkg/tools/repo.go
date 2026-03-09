@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/services"
+	"github.com/operatoronline/go-operator/pkg/services"
 )
 
 // RepoTool gives agents Git version control via the go-repo service.

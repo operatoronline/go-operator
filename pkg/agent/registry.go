@@ -3,10 +3,10 @@ package agent
 import (
 	"sync"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
-	"github.com/operatoronline/Operator-OS/pkg/routing"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/routing"
 )
 
 // AgentRegistry manages multiple agent instances and routes messages to them.

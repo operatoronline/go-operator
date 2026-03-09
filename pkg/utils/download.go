@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 // DownloadToFile streams an HTTP response body to a temporary file in small

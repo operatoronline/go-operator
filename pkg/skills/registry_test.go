@@ -8,7 +8,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/operatoronline/Operator-OS/pkg/utils"
+	"github.com/operatoronline/go-operator/pkg/utils"
 )
 
 // mockRegistry is a test double implementing SkillRegistry.

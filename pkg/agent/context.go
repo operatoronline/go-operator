@@ -12,9 +12,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
-	"github.com/operatoronline/Operator-OS/pkg/skills"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/skills"
 )
 
 type ContextBuilder struct {

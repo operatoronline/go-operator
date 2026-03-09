@@ -1,5 +1,5 @@
 // Operator - Ultra-lightweight personal AI agent
-// Operator OS — github.com/operatoronline/Operator-OS
+// Operator OS — github.com/operatoronline/go-operator
 // License: MIT
 //
 // Copyright (c) 2026 Operator contributors
@@ -17,12 +17,12 @@ import (
 
 	"golang.org/x/time/rate"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/constants"
-	"github.com/operatoronline/Operator-OS/pkg/health"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/media"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/constants"
+	"github.com/operatoronline/go-operator/pkg/health"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/media"
 )
 
 const (

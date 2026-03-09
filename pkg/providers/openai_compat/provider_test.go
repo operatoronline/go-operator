@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers/protocoltypes"
+	"github.com/operatoronline/go-operator/pkg/providers/protocoltypes"
 )
 
 func TestProviderChat_UsesMaxCompletionTokensForGLM(t *testing.T) {

@@ -8,12 +8,12 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
-	"github.com/operatoronline/Operator-OS/pkg/routing"
-	"github.com/operatoronline/Operator-OS/pkg/services"
-	"github.com/operatoronline/Operator-OS/pkg/session"
-	"github.com/operatoronline/Operator-OS/pkg/tools"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/routing"
+	"github.com/operatoronline/go-operator/pkg/services"
+	"github.com/operatoronline/go-operator/pkg/session"
+	"github.com/operatoronline/go-operator/pkg/tools"
 )
 
 // AgentInstance represents a fully configured agent with its own workspace,

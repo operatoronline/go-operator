@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/migrate/internal"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/migrate/internal"
 )
 
 var providerMapping = map[string]string{

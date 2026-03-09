@@ -6,7 +6,7 @@ package identity
 import (
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/bus"
 )
 
 // BuildCanonicalID constructs a canonical "platform:id" identifier.

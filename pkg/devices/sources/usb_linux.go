@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/operatoronline/Operator-OS/pkg/devices/events"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/devices/events"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 var usbClassToCapability = map[string]string{

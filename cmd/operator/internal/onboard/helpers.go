@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 func onboard() {

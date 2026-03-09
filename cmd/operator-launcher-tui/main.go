@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator-launcher-tui/internal/ui"
+	"github.com/operatoronline/go-operator/cmd/operator-launcher-tui/internal/ui"
 )
 
 func main() {

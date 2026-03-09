@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/metrics"
+	"github.com/operatoronline/go-operator/pkg/metrics"
 )
 
 type Server struct {

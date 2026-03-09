@@ -1,5 +1,5 @@
 // Operator - Ultra-lightweight personal AI agent
-// Operator OS — github.com/operatoronline/Operator-OS
+// Operator OS — github.com/operatoronline/go-operator
 // License: MIT
 //
 // Copyright (c) 2026 Operator contributors

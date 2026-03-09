@@ -1,4 +1,4 @@
-module github.com/operatoronline/Operator-OS
+module github.com/operatoronline/go-operator
 
 go 1.25.7
 

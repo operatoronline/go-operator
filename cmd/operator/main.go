@@ -1,5 +1,5 @@
 // Operator - Ultra-lightweight personal AI agent
-// Operator OS — github.com/operatoronline/Operator-OS
+// Operator OS — github.com/operatoronline/go-operator
 // License: MIT
 //
 // Copyright (c) 2026 Operator contributors
@@ -12,17 +12,17 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/agent"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/auth"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/cron"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/gateway"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/migrate"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/onboard"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/skills"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/status"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/svcctl"
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal/version"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/agent"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/auth"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/cron"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/gateway"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/migrate"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/onboard"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/skills"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/status"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/svcctl"
+	"github.com/operatoronline/go-operator/cmd/operator/internal/version"
 )
 
 func NewOperatorCommand() *cobra.Command {

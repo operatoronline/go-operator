@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/migrate/internal"
-	"github.com/operatoronline/Operator-OS/pkg/migrate/sources/openclaw"
+	"github.com/operatoronline/go-operator/pkg/migrate/internal"
+	"github.com/operatoronline/go-operator/pkg/migrate/sources/openclaw"
 )
 
 type (

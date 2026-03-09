@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 type mockRegistryProvider struct{}

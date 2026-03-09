@@ -1,5 +1,5 @@
 package devices
 
-import "github.com/operatoronline/Operator-OS/pkg/devices/events"
+import "github.com/operatoronline/go-operator/pkg/devices/events"
 
 type EventSource = events.EventSource

@@ -7,10 +7,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/cron"
-	"github.com/operatoronline/Operator-OS/pkg/utils"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/cron"
+	"github.com/operatoronline/go-operator/pkg/utils"
 )
 
 // JobExecutor is the interface for executing cron jobs through the agent

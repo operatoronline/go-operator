@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 // MockLLMProvider is a test implementation of LLMProvider

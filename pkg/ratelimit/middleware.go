@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/users"
+	"github.com/operatoronline/go-operator/pkg/users"
 )
 
 // Middleware returns an HTTP middleware that enforces per-user rate limits.

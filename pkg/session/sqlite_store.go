@@ -9,7 +9,7 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 // SQLiteStore implements SessionStore backed by a SQLite database.

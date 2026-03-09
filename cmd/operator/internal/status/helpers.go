@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
-	"github.com/operatoronline/Operator-OS/pkg/auth"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/pkg/auth"
 )
 
 func statusCmd() {

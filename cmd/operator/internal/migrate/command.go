@@ -3,7 +3,7 @@ package migrate
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/operatoronline/Operator-OS/pkg/migrate"
+	"github.com/operatoronline/go-operator/pkg/migrate"
 )
 
 func NewMigrateCommand() *cobra.Command {

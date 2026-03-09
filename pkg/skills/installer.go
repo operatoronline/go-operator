@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/fileutil"
-	"github.com/operatoronline/Operator-OS/pkg/utils"
+	"github.com/operatoronline/go-operator/pkg/fileutil"
+	"github.com/operatoronline/go-operator/pkg/utils"
 )
 
 type SkillInstaller struct {

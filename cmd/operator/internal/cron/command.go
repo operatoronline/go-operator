@@ -6,7 +6,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
 )
 
 func NewCronCommand() *cobra.Command {

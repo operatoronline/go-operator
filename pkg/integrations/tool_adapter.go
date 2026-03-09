@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/tools"
+	"github.com/operatoronline/go-operator/pkg/tools"
 )
 
 // IntegrationToolExecutor is the function signature for executing an integration tool.

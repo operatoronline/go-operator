@@ -11,11 +11,11 @@ import (
 
 	"github.com/chzyer/readline"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
-	"github.com/operatoronline/Operator-OS/pkg/agent"
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/pkg/agent"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 func agentCmd(message, sessionKey, model string, debug bool) error {

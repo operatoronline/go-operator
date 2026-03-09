@@ -3,7 +3,7 @@ package agent
 import (
 	"context"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 type mockProvider struct{}

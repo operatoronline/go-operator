@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 // DetectHardwareProfile reads system memory and returns the appropriate profile.

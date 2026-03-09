@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/tools"
+	"github.com/operatoronline/go-operator/pkg/tools"
 )
 
 func TestExecuteHeartbeat_Async(t *testing.T) {

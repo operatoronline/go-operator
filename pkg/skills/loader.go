@@ -10,7 +10,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/logger"
 )
 
 var (

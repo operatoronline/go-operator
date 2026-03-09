@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/services"
+	"github.com/operatoronline/go-operator/pkg/services"
 )
 
 // BrowserTool gives agents access to a real browser via the go-browser service.

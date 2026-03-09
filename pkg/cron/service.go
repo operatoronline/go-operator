@@ -12,7 +12,7 @@ import (
 
 	"github.com/adhocore/gronx"
 
-	"github.com/operatoronline/Operator-OS/pkg/fileutil"
+	"github.com/operatoronline/go-operator/pkg/fileutil"
 )
 
 type CronSchedule struct {

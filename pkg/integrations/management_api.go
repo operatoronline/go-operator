@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/oauth"
+	"github.com/operatoronline/go-operator/pkg/oauth"
 )
 
 // ManagementAPI provides full integration lifecycle management endpoints.

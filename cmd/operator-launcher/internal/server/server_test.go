@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 // ── Config API tests ─────────────────────────────────────────────

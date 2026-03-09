@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 // --- mock types ---

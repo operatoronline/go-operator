@@ -1,5 +1,5 @@
 // Operator - Ultra-lightweight personal AI agent
-// Operator OS — github.com/operatoronline/Operator-OS
+// Operator OS — github.com/operatoronline/go-operator
 // License: MIT
 //
 // Copyright (c) 2026 Operator contributors
@@ -18,19 +18,19 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/channels"
-	"github.com/operatoronline/Operator-OS/pkg/config"
-	"github.com/operatoronline/Operator-OS/pkg/constants"
-	"github.com/operatoronline/Operator-OS/pkg/logger"
-	"github.com/operatoronline/Operator-OS/pkg/mcp"
-	"github.com/operatoronline/Operator-OS/pkg/media"
-	"github.com/operatoronline/Operator-OS/pkg/providers"
-	"github.com/operatoronline/Operator-OS/pkg/routing"
-	"github.com/operatoronline/Operator-OS/pkg/skills"
-	"github.com/operatoronline/Operator-OS/pkg/state"
-	"github.com/operatoronline/Operator-OS/pkg/tools"
-	"github.com/operatoronline/Operator-OS/pkg/utils"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/channels"
+	"github.com/operatoronline/go-operator/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/constants"
+	"github.com/operatoronline/go-operator/pkg/logger"
+	"github.com/operatoronline/go-operator/pkg/mcp"
+	"github.com/operatoronline/go-operator/pkg/media"
+	"github.com/operatoronline/go-operator/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/routing"
+	"github.com/operatoronline/go-operator/pkg/skills"
+	"github.com/operatoronline/go-operator/pkg/state"
+	"github.com/operatoronline/go-operator/pkg/tools"
+	"github.com/operatoronline/go-operator/pkg/utils"
 )
 
 type AgentLoop struct {

@@ -9,8 +9,8 @@ keywords:
   - agent
   - llm
   - operator
-home: https://github.com/operatoronline/Operator-OS
+home: https://github.com/operatoronline/go-operator
 sources:
-  - https://github.com/operatoronline/Operator-OS
+  - https://github.com/operatoronline/go-operator
 maintainers:
   - name: Operator OS Contributors

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/cron"
+	"github.com/operatoronline/go-operator/pkg/cron"
 )
 
 func cronListCmd(storePath string) {

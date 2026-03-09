@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/operatoronline/Operator-OS/pkg/skills"
+	"github.com/operatoronline/go-operator/pkg/skills"
 )
 
 func TestInstallSkillToolName(t *testing.T) {

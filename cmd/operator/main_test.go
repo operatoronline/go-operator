@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/operatoronline/Operator-OS/cmd/operator/internal"
+	"github.com/operatoronline/go-operator/cmd/operator/internal"
 )
 
 func TestNewOperatorCommand(t *testing.T) {

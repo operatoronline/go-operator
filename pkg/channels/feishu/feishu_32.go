@@ -6,9 +6,9 @@ import (
 	"context"
 	"errors"
 
-	"github.com/operatoronline/Operator-OS/pkg/bus"
-	"github.com/operatoronline/Operator-OS/pkg/channels"
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/bus"
+	"github.com/operatoronline/go-operator/pkg/channels"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 // FeishuChannel is a stub implementation for 32-bit architectures

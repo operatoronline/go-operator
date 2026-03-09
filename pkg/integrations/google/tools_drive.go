@@ -1,6 +1,6 @@
 package google
 
-import "github.com/operatoronline/Operator-OS/pkg/integrations"
+import "github.com/operatoronline/go-operator/pkg/integrations"
 
 // Drive tool names.
 const (

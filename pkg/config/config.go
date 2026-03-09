@@ -8,7 +8,7 @@ import (
 
 	"github.com/caarlos0/env/v11"
 
-	"github.com/operatoronline/Operator-OS/pkg/fileutil"
+	"github.com/operatoronline/go-operator/pkg/fileutil"
 )
 
 // rrCounter is a global counter for round-robin load balancing across models.

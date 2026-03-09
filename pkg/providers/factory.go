@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/auth"
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/auth"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 const defaultAnthropicAPIBase = "https://api.anthropic.com/v1"

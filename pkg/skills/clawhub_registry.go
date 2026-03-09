@@ -10,7 +10,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/operatoronline/Operator-OS/pkg/utils"
+	"github.com/operatoronline/go-operator/pkg/utils"
 )
 
 const (

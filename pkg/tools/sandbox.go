@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/operatoronline/Operator-OS/pkg/services"
+	"github.com/operatoronline/go-operator/pkg/services"
 )
 
 // SandboxTool gives agents secure, isolated code execution via the go-sandbox service.

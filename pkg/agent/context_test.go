@@ -3,7 +3,7 @@ package agent
 import (
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/providers"
+	"github.com/operatoronline/go-operator/pkg/providers"
 )
 
 func msg(role, content string) providers.Message {

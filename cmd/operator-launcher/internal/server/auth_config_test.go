@@ -4,8 +4,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/operatoronline/Operator-OS/pkg/auth"
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/auth"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 // ── Model identification helpers ─────────────────────────────────

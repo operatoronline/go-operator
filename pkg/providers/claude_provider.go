@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	anthropicprovider "github.com/operatoronline/Operator-OS/pkg/providers/anthropic"
+	anthropicprovider "github.com/operatoronline/go-operator/pkg/providers/anthropic"
 )
 
 type ClaudeProvider struct {

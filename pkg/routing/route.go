@@ -3,7 +3,7 @@ package routing
 import (
 	"strings"
 
-	"github.com/operatoronline/Operator-OS/pkg/config"
+	"github.com/operatoronline/go-operator/pkg/config"
 )
 
 // RouteInput contains the routing context from an inbound message.
