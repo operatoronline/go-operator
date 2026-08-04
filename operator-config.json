@@ -1,14 +1,14 @@
 {
   "model_list": [
     {
-      "model_name": "gemini-3-pro",
-      "model": "gemini/gemini-3-pro-preview",
-      "api_key": "AIzaSyALD9I21aYq9ORpkuR4SCvyvgEsAR0djA4"
+      "model_name": "gemini-3.1-pro-preview",
+      "model": "gemini/gemini-3.1-pro-preview",
+      "api_key": "AIzaSyCZWByX4ThXu96tcy3hRy34uP9GQDN4loU"
     }
   ],
   "agents": {
     "defaults": {
-      "model": "gemini-3-pro",
+      "model": "gemini-3.1-pro-preview",
       "restrict_to_workspace": false
     }
   },
@@ -17,7 +17,9 @@
       "enabled": true,
       "token": "Msqam_QEYPOKBkv54AJ560-jhmWFzlteMC02RCLCI6Y",
       "allow_token_query": true,
-      "allow_origins": ["*"],
+      "allow_origins": [
+        "*"
+      ],
       "max_connections": 50
     }
   },
