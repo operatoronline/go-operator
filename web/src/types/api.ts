@@ -132,21 +132,21 @@ export interface PlanLimits {
   max_messages_per_month: number
   max_tokens_per_month: number
   max_integrations: number
-  max_storage_mb: number
+  max_storage_bytes: number
   max_team_members: number
   allowed_models: string[]
   custom_skills: boolean
-  api_access: boolean
-  rate_limit_rpm: number
-  rate_limit_burst: number
-  rate_limit_daily: number
+  api_access: string
+  rate_requests_per_minute: number
+  rate_burst_size: number
+  rate_daily_limit: number
 }
 
 export interface Plan {
   id: PlanId
   name: string
-  price_monthly_cents: number
-  price_yearly_cents: number
+  price_monthly: number
+  price_yearly: number
   active: boolean
   limits: PlanLimits
 }

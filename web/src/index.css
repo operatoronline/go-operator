@@ -131,10 +131,10 @@
   --font-family-sans: var(--font);
   --font-family-mono: var(--mono);
 
-  --radius-xs: var(--radius-xs);
-  --radius-sm: var(--radius-sm);
-  --radius-md: var(--radius-md);
-  --radius-lg: var(--radius);
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
 
   /* Z-index scale for layered UI */
   --z-nav: 80;

@@ -36,6 +36,12 @@ function formatPrice(cents: number): string {
   return `$${(cents / 100).toFixed(cents % 100 === 0 ? 0 : 2)}`
 }
 
+function formatStorage(bytes: number): string {
+  if (bytes <= 0) return 'Unlimited storage'
+  if (bytes >= 1_073_741_824) return `${(bytes / 1_073_741_824).toFixed(bytes % 1_073_741_824 === 0 ? 0 : 1)}GB storage`
+  return `${Math.round(bytes / 1_048_576)}MB storage`
+}
+
 function formatLimit(value: number, suffix: string): string {
   if (value <= 0) return 'Unlimited'
   if (value >= 1_000_000) return `${(value / 1_000_000).toFixed(value % 1_000_000 === 0 ? 0 : 1)}M ${suffix}`
@@ -45,10 +51,10 @@ function formatLimit(value: number, suffix: string): string {
 
 function PlanCardRaw({ plan, currentPlanId, interval, onSelect, loading, recommended }: PlanCardProps) {
   const isCurrent = plan.id === currentPlanId
-  const price = interval === 'yearly' ? plan.price_yearly_cents : plan.price_monthly_cents
-  const monthlyPrice = interval === 'yearly' ? Math.round(plan.price_yearly_cents / 12) : plan.price_monthly_cents
-  const yearlyMonthly = Math.round(plan.price_yearly_cents / 12)
-  const monthlyCost = plan.price_monthly_cents
+  const price = interval === 'yearly' ? plan.price_yearly : plan.price_monthly
+  const monthlyPrice = interval === 'yearly' ? Math.round(plan.price_yearly / 12) : plan.price_monthly
+  const yearlyMonthly = Math.round(plan.price_yearly / 12)
+  const monthlyCost = plan.price_monthly
   const savings = interval === 'yearly' && monthlyCost > 0
     ? Math.round(((monthlyCost - yearlyMonthly) / monthlyCost) * 100)
     : 0
@@ -61,9 +67,9 @@ function PlanCardRaw({ plan, currentPlanId, interval, onSelect, loading, recomme
     { label: formatLimit(plan.limits.max_messages_per_month, 'messages/mo'), included: true },
     { label: formatLimit(plan.limits.max_tokens_per_month, 'tokens/mo'), included: true },
     { label: `${plan.limits.max_integrations} integration${plan.limits.max_integrations !== 1 ? 's' : ''}`, included: plan.limits.max_integrations > 0 },
-    { label: `${plan.limits.max_storage_mb}MB storage`, included: plan.limits.max_storage_mb > 0 },
+    { label: formatStorage(plan.limits.max_storage_bytes), included: plan.limits.max_storage_bytes > 0 },
     { label: 'Custom skills', included: plan.limits.custom_skills },
-    { label: 'API access', included: plan.limits.api_access },
+    { label: 'API access', included: plan.limits.api_access !== 'none' },
     { label: `${plan.limits.max_team_members} team member${plan.limits.max_team_members !== 1 ? 's' : ''}`, included: plan.limits.max_team_members > 1 },
   ]
 
